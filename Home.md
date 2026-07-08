@@ -27,13 +27,13 @@ segments when bandwidth gets tight.
 | [[Features]] | Everything Scr33nX can do, by area |
 | [[Usage]] | Day‑to‑day: add models, record, split, rank |
 | [[Settings]] | Every setting in the left panel explained |
-| [[Browser Extension|Browser-Extension]] | One‑click add from Chrome/Firefox |
-| [[Telegram Pipeline|Telegram-Pipeline]] | Auto‑convert + upload finished recordings |
-| [[Local Control API|Local-Control-API]] | The HTTP API on port 5200 |
-| [[OpenClaw Bot|OpenClaw-Bot]] | Drive Scr33nX from your phone |
-| [[Recording Internals|Recording-Internals]] | Relay, resolvers, quality pinning |
+| [[Browser Extension\|Browser-Extension]] | One‑click add from Chrome/Firefox |
+| [[Telegram Pipeline\|Telegram-Pipeline]] | Auto‑convert + upload finished recordings |
+| [[Local Control API\|Local-Control-API]] | The HTTP API on port 5200 |
+| [[OpenClaw Bot\|OpenClaw-Bot]] | Drive Scr33nX from your phone |
+| [[Recording Internals\|Recording-Internals]] | Relay, resolvers, quality pinning |
 | [[Troubleshooting]] | Common problems and fixes |
-| [[Release History|Release-History]] | Version‑by‑version changes |
+| [[Release History\|Release-History]] | Version‑by‑version changes |
 
 ---
 
