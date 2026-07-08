@@ -1,5 +1,8 @@
 # Usage
 
+*These steps apply to both interfaces — the default UI and the classic one
+(`--classic`) behave the same way; only the look differs. See [[Installation]].*
+
 1. **Add models** using the left panel — enter the username (or paste a full
    model URL; the site is auto‑detected) and select the site: `chaturbate`,
    `stripchat`, `camsoda`, or `myfreecams`.
@@ -17,6 +20,10 @@
    tab (click a star in the **RANK** column, or right‑click → **Set Rank** to
    rate a whole selection), then click the `RANK` header to sort. Ranks stay
    with the model across both tabs and persist between sessions.
+8. **Preview a stream** — right‑click an **online (or recording)** model →
+   **Preview** to watch it live (offline models are skipped with a note).
+   Choose external or embedded, and the preferred engine, under **Settings →
+   Stream preview**.
 
 ---
 

@@ -37,9 +37,24 @@ segments when bandwidth gets tight.
 
 ---
 
+## Two interfaces, one engine
+
+Since **V2.0**, Scr33nX ships two interfaces on the same recording engine,
+settings, and config files:
+
+- **Default** — a modern native window (Windows WebView2), launched by
+  `Scr33nX.bat` (or `Scr33nX-WebUI.bat`).
+- **Classic** — the original Tk interface, launched by `Scr33nX-Classic.bat`
+  (or `Scr33nX.bat --classic`).
+
+Everything in this wiki applies to both — only the look differs. See
+[[Installation]] for details.
+
 ## Requirements at a glance
 
 - **Windows 10/11**
+- **WebView2 Runtime** — for the default UI; built into Windows 11, usually
+  present on Windows 10 via Edge auto‑update
 - **Python 3.10+** (add to PATH during install)
 - **ffmpeg**
 - **Playwright Chromium** — only for the Stripchat browser fallback
