@@ -42,7 +42,17 @@ See [[Recording Internals|Recording-Internals]] for how all of this works.
   going offline no longer triggers a false warning.
 - **▶ Stream preview** — right‑click an online/recording model → **Preview**.
   External mode opens a standalone mpv/VLC/ffplay window; embedded mode plays
-  in‑app (a built‑in player in the default UI, VLC/mpv in the classic UI).
+  in‑app (a built‑in player in the default UI, VLC/mpv in the classic UI). The
+  embedded preview shows the model's live status plus **▶ REC / ⏹ Stop**
+  buttons — starting a model that isn't in the Recorder adds it automatically.
+- **▶ Player tab** *(default UI only)* — open several models as live tiles
+  picked from Recorder/Saved Models. All tiles stream **muted** at once in a
+  **Grid** wall; click a tile for **Theater** mode (that tile large, with
+  player controls and **▶ REC / ⏹ Stop**, the rest in a Bottom/Side thumbnail
+  strip, still playing). Add tiles via **+ Add Tile** or right‑click an
+  online/recording model → **▶ Add to Player**. The open‑tile count is capped
+  by **Max Player tiles** in [[Settings]] (every tile is a live stream, so
+  it's also a bandwidth/CPU cap).
 - **Saved Models** tab — view‑only watchlist with online/offline status,
   import/export, and a background scanner.
 - **⭐ 1–5 star ranks** — rate any model on the Recorder or Saved Models tab
@@ -61,7 +71,9 @@ See [[Recording Internals|Recording-Internals]] for how all of this works.
   Chromium) instantly, like Task Manager's *End Task*; confirms only if a
   recording is active. Also available from the tray menu.
 - **⛔ Low‑disk guard** (off by default) — stops all recordings and blocks new
-  ones when the output drive drops below 20 GB free; recovers automatically.
+  ones when the output drive drops below a configurable **Stop** threshold
+  (default 20 GB free); recovers automatically once free space climbs back to
+  a separate **Resume** threshold (default 40 GB), so it can't flap on/off.
 - **Single‑instance lock** — a second Scr33nX can't silently corrupt your
   models/ranks; it shows a warning and closes itself instead.
 - Minimize to system tray.

@@ -23,7 +23,15 @@
 8. **Preview a stream** — right‑click an **online (or recording)** model →
    **Preview** to watch it live (offline models are skipped with a note).
    Choose external or embedded, and the preferred engine, under **Settings →
-   Stream preview**.
+   Stream preview**. The embedded preview has **▶ REC / ⏹ Stop** buttons next
+   to a live status badge — REC starts recording the model on the spot (adding
+   it to the Recorder first if needed).
+9. **Watch several at once** *(default UI)* — the **▶ Player** tab opens
+   models as live muted tiles in a **Grid** wall; click one for **Theater**
+   mode (large player with controls and its own REC/Stop, the rest in a
+   thumbnail strip). Add tiles with **+ Add Tile** or right‑click an online
+   model → **▶ Add to Player**. Tile count is capped by **Max Player tiles**
+   in Settings, since every open tile is a live stream.
 
 ---
 

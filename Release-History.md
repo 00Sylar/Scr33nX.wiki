@@ -6,6 +6,42 @@ in the repository, and each version is also a
 
 ---
 
+## V2.1 — 2026‑07‑09
+
+**The ▶ Player tab.** Watch several live models at once inside the app, and
+record straight from what you're watching.
+
+**Added**
+- **▶ Player tab** *(default UI)* — models open as live **muted** tiles in a
+  **Grid** wall; click a tile for **Theater** mode (that tile large + a
+  Bottom/Side thumbnail strip, all still playing). Add tiles via **+ Add
+  Tile** or right‑click → **▶ Add to Player**; capped by a new **Max Player
+  tiles** setting (1–20, default 9).
+- **▶ REC / ⏹ Stop from the Player and the embedded preview** — next to a
+  live status badge. Starting a model that isn't in the Recorder adds it
+  automatically.
+- **Configurable low‑disk thresholds** — separate **Stop below** / **Resume
+  at** GB values (defaults 20/40) replace the hardcoded 20 GB cutoff, in both
+  UIs.
+
+**Changed**
+- All six navigation tabs now have matching icons; Theater layout always
+  keeps the thumbnail strip on screen; switching tiles no longer rebuffers
+  streams.
+
+**Fixed**
+- Star ratings no longer silently lost when rating a model right after
+  adding it.
+- Low‑disk guard no longer start/stop loops around the threshold
+  (stop/resume hysteresis).
+- Telegram uploads: failed sends are no longer marked as uploaded and
+  forgotten — they log the real error and retry (up to 3×); files still
+  being written by ffmpeg are never queued; wrongly‑marked files from before
+  will upload on the next run.
+- A long list of Player‑tile bugs: invisible/duplicate tiles, streams
+  playing into hidden elements, silent failures that never retried, and
+  background streams continuing after leaving the tab.
+
 ## V2.0 — 2026‑07‑07
 
 **The web UI redesign.** A complete visual and structural rebuild — a modern
